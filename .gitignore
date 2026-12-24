@@ -1,0 +1,21 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+.idea/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Kept out of source control: real API keys & Firebase config
+google-services.json
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
